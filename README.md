@@ -1,7 +1,6 @@
 
 ## Project Description
-A system developed to manage
-student information.
+Design a normalized ER Diagram using a Supportive Tool
 
 ## Technologies Used
 - MySQL
