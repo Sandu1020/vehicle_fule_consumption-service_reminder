@@ -3,7 +3,7 @@
 Design a normalized ER Diagram using a Supportive Tool
 
 ## Technologies Used
-- MySQL
+- MySQL Workbench
 
 ## Main Features
 ER Diagram
